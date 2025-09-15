@@ -1,0 +1,484 @@
+/* header css */
+@media screen and (max-width: 1359px) {
+   
+    .site-navi-bar_wrap{
+        padding: 0 76px;
+      }
+
+      .util-nav .private-nav{
+        display: none;
+      }
+
+      /* html 추가 */
+      .util-nav .util-mypage{
+        display: flex;
+      }
+
+      .site-navi-bar_wrap .util-nav{
+        column-gap: 1.5rem;
+      }
+}
+
+@media screen and (max-width: 1023px) {
+    header, .site-navi-bar_main .logo, .site-navi-bar_main .main-nav, .site-navi-bar_wrap .util-nav{
+        height: 60px;
+    }
+
+    .site-navi-bar_wrap{
+        padding: 0 20px;
+    }
+
+    .site-navi-bar_main .logo{
+        width: 84px;
+    }
+
+    .site-navi-bar_main .main-nav, .util-nav .util-search{
+        display: none;
+    }
+
+   
+
+}
+
+
+/* main hero page(section01) css */
+@media screen and (max-width: 1359px) {
+
+
+    .main-hero .main-hero-slide{
+        top: 50px;
+    }
+
+    .main-hero .main-hero-slide{
+        margin-left: 225px;
+      }
+
+    .main-hero .text-nodes h3, p{
+        font-size: 18px;
+    }
+
+    .main-hero .text-nodes h2{
+        font-size: 45px;
+      }
+
+    .hero-slide-index{
+        margin-bottom: 80px;
+    }
+
+    .hero-slide-index button{
+        margin: 0 6px;
+    }
+    
+    .main-hero .cta-nodes .cta-nodes_wrap span{
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .main-hero .cta-nodes{
+        top: 300px;
+    }
+}
+
+@media screen and (max-width: 1023px) {
+    .section01{
+        top: 60px;
+    }
+
+    .main-hero .main-hero-slide{
+        margin-left: 60px;
+        top: 10px;
+    }
+
+    .main-hero .cta-nodes{
+        top: 250px;
+    }
+
+    .hero-slide-index{
+        margin-bottom: 40px;
+    }
+ 
+   
+}
+
+@media screen and (max-width: 844px) {
+    .main-hero .cta-nodes{
+        top: 120px;
+    }
+    
+   
+
+    .chatbot-box{
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .chatbot-box img{
+        width: 40px;
+    }
+}
+
+/* section02 page css */
+@media screen and (max-width: 1359px) {
+
+    .section02{
+        padding: 250px 0 0 225px;
+    }
+
+    .section02 .section02-lineup .section02-title{
+        font-size: 26px;
+    }
+
+    .section02 .section02-lineup .section02-desc{
+        padding: 15px 0;
+        font-size: 12px;
+    }
+
+    .section02 .section02-cate{
+        max-width: 900px;
+    }
+
+    .section02 .section02-cate-title .section02-vehicle-name{
+        font-size: 18px;
+    }
+
+    .section02 .section02-cate-btn{
+        padding-top: 14px;
+        padding-bottom: 14px;
+        height: 48px;
+    
+    }
+
+    .section02 .section02-catebox_wrap{
+        margin-bottom: 30px;
+    }
+
+
+}
+
+
+@media screen and (max-width: 1023px) {
+    .section02{
+        padding: 200px 0 0 100px;
+    }
+
+    .section02 .section02-cate{
+        max-width: 680px;
+        column-gap: 20px;
+    }
+}
+
+
+/* section04 page css */
+@media screen and (max-width: 1359px) {
+
+    .section04{
+        height: 1100px;
+    }
+
+    .section04 .section04-swiper{
+        padding-top: 100px;
+    }
+
+    .section04 .section04-title{
+        padding: 0 225px;
+    }
+
+    .section04 .section04-prev, .section04 .section04-next{
+        padding-left: 0;
+    }
+
+    .section04 .section04-pagenation{
+        padding-bottom: 200px;
+    }
+
+}
+
+@media screen and (max-width: 1023px) {
+    .section04 .section04-background{
+        background-size: 170%;
+    }
+
+    .section04 .section04-title{
+        padding: 0 30px;
+    }
+
+    .section04 .section04-slider-btn{
+        display: none;
+    }
+
+    .section04 .section04-swiper{
+        padding-top: 60px;
+    }
+
+    .section04 .section04-pagenation{
+        padding-bottom: 250px;
+    }
+
+    .section04 .section04-swiper .section04-slide{
+        max-width: 510px;
+    }
+
+    .section04 .section04-swiper .section04-slide img{
+        max-width: 510px;
+    }
+}
+
+
+/* section05 page css */
+@media screen and (max-width: 1359px) {
+    .section05{
+        margin-bottom: 0;
+        gap: 20px;
+      }
+    
+    .section05 .section05-imgbox .section05-content span{
+        font-size: 20px;
+    }
+
+    .section05 .section05-imgbox .section05-content{
+        padding: 25px 200px 0 25px;
+    }
+
+    .section05 .section05-imgbox .section05-content p {
+        font-size: 12px;
+        padding: 10px 0;
+        line-height: 24px;
+    }
+
+    .section05 .section05-imgbox .section05-content a{
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 1023px){
+    /* html 추가 */
+    .section05 .section05-imgbox .section05-img_wrap .img1920{
+        display: none;
+    }
+
+    .section05 .section05-imgbox .section05-img_wrap .img1023{
+        display: block;
+    }
+
+    .section05{
+        margin-bottom: 200px;
+    }
+}
+
+
+/* section06 page css */
+@media screen and (max-width: 1359px) {
+    .section06{
+        height: 590px;
+        margin-bottom: 200px;
+      }
+
+    .section06 .section06-content {
+        margin: 0 76px;
+    }
+
+    .section06 .section06-content h2{
+        font-size: 26px;
+      }
+    
+    .section06 .section06-content p{
+        margin: 30px 0 20px 0;
+        font-size: 16px;
+    }
+
+    .section06 .section06-btn{
+        width: 188px;
+        height: 48px;
+        padding-top: 14px;
+        padding-bottom: 14px;
+      }
+}
+
+@media screen and (max-width: 1023px){
+
+    .section06{
+        height: 410px;
+    }
+
+    .section06 .section06-content {
+        margin: 0 58px;
+    }
+}
+
+
+/* section07 page css */
+@media screen and (max-width: 1359px) {
+
+    .section07{
+        padding: 100px 0;
+    }
+
+    .section07 .section07-contentbox{
+        padding: 0 100px;
+    }
+
+    .section07 .section07-contentbox .section07-title h2{
+        font-size: 28px;
+    }
+}
+
+
+@media screen and (max-width: 1023px){
+    .section07 .section07-contentbox{
+        padding: 0 76px;
+    }
+
+    .section07 .section07-contentbox .section07-title{
+        margin-bottom: 120px;
+    }
+}
+
+/* section08 page css */
+@media screen and (max-width: 1359px){
+    .section08{
+        padding: 95px 0;
+    }
+
+    .section08 .section08-wrap{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        row-gap: 50px;
+    }
+
+    .section08 .section08-wrap em{
+        font-size: 20px;
+    }
+
+    .section08 .section08-wrap .section08-linkbox span{
+        font-size: 12px;
+    }
+}
+
+
+/* footer css */
+@media screen and (max-width: 1359px){
+    footer{
+        padding: 0 76px;
+    }
+
+    .footer-bottom .footer-inner .footer-legal span, .footer-bottom .footer-family .family-item{
+        margin-right: 20px;
+    }
+}
+
+@media screen and (max-width: 1023px) {
+    footer{
+        padding: 0 20px;
+    }
+
+    .footer-info .footer-info_share span, .footer-info .footer-info_share i{
+        display: none;
+    }
+
+    /* html 추가 */
+    .footer-info .footer-info_share .ri-share-forward-fill{
+        display: block;
+        color: #fff;
+        margin-left: 10px;
+    }
+
+    .footer-notice{
+        flex-direction: column;
+        row-gap: 40px;
+        padding: 40px 0;
+    }
+
+    .footer-top{
+        padding: 0;
+    }
+
+    .footer-top .footer-sitemap{
+        flex-direction: column;
+    }
+
+    .footer-top .footer-sitemap-item{
+        width: 100%;
+        padding: 0;
+    }
+
+    /* 아이콘 추가 */
+    .footer-top .footer-sitemap-item .sitemap-list {
+        display: none;
+    }
+
+    .footer-top .footer-sitemap-item .sitemap-title{
+        padding: 20px 10px 20px 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        i{
+            font-size: 20px;
+        }
+    }
+
+    /* 클래스명 추가 */
+    .footer-bottom .footer-inner.tablet{
+        flex-direction: column;
+        align-items: center;
+        row-gap: 30px;
+    }
+
+    .footer-bottom .footer-inner .footer-legal{
+        flex-direction: column;
+        justify-content: center;
+        row-gap: 20px;
+        div{
+            display: flex;
+            justify-content: center;
+        }
+    }
+
+    .footer-row-middle .footer-inner{
+        flex-direction: column;
+        row-gap: 50px;
+    }
+
+    .footer-row-middle .footer-inner .lang-box{
+        width: 50%;
+        padding-top: 13px;
+        padding-bottom: 13px;
+    }
+
+    .footer-bottom .footer-ally{
+        display: none;
+    }
+
+    .footer-bottom .footer-copyright span{
+        font-size: 12px;
+    }
+
+    .footer-bottom .footer-family{
+        width: 100%;
+        flex-direction: column;
+    }
+    
+    .footer-bottom .footer-family .family-item{
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .footer-bottom .footer-family .family-item i{
+        order: 1;
+    }
+    /* 
+    order 속성
+
+    order는 Flexbox 레이아웃에서만 동작합니다.
+
+    기본값은 0이며, 숫자가 작을수록 앞쪽에 배치됩니다.
+
+    order: 1로 지정하면, 기본값 0을 가진 다른 요소들 뒤에 배치됩니다. */
+
+    .footer-bottom .footer-family{
+        row-gap: 30px;
+    }
+
+    
+}
